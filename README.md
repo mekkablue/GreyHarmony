@@ -4,7 +4,7 @@ Grey Harmony (*de:* Graue Harmonie, *fr:* Harmonie grise, *es:* Armonía gris, *
  
 ## Usage
 
-To harmonize the transition between two curve segments, select the green on-curve node between the two segments, and run *Filter > Grey Harmony* (Ctrl-Shift-X). The selected on-curve node will be moved to the G2 position (‘harmonized’) between the two adjacent handles:
+To harmonize the transition between two curve segments, select the green on-curve node between the two segments, and run *Filter > Grey Harmony* (Ctrl-Shift-X). The on-curve node stays where it is. Instead, the two adjacent handles are shifted together, so that the node ends up in the G2 (‘harmonized’) position between them:
 
 ![Grey Harmony: before and after](GreyHarmonyScreenshot.png)
 
